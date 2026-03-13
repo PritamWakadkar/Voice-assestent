@@ -1,4 +1,4 @@
-import React, { useContext, useEffect } from 'react' // 1. Added useEffect
+import React, { useContext, useEffect } from 'react'  
 import va from  './assets/aiimg.jpg'
 import "./app.css"
 import { FaMicrophone } from "react-icons/fa";
@@ -9,11 +9,7 @@ import aiimg from './assets/aiVoice.gif'
 const App = () => {
   let { recognition, speak ,speaking, setSpeaking,prompt,response , setPrompt , setResponse} = useContext(Datacontext)
 
-  // 2. Wrap the initial greeting in useEffect so it only runs ONCE
-  // useEffect(() => {
-  //   speak("Hello, I am  2.0, your virtual assistant. How can I help you?");
-  // }, [speak]); // Dependency array ensures it runs correctly
-
+   
   return (
     <div className='bg-black flex items-center gap-10 justify-center  flex-col  h-screen w-full '>
       <img src={va} alt="" className='h-92 w-90 ' />
